@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Smartwatch outline -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M30,25 L90,25 A10,10 0 0,1 100,35 L100,85 A10,10 0 0,1 90,95 L30,95 A10,10 0 0,1 20,85 L20,35 A10,10 0 0,1 30,25 Z" />
+    
+    <!-- Watch strap top -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M45,25 L45,10 A6,6 0 0,1 51,4 L69,4 A6,6 0 0,1 75,10 L75,25" />
+    
+    <!-- Watch strap bottom -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M45,95 L45,110 A6,6 0 0,0 51,116 L69,116 A6,6 0 0,0 75,110 L75,95" />
+    
+    <!-- Red circle background for pulse -->
+    <path
+        android:fillColor="#FFFF4444"
+        android:pathData="M35,35 A25,25 0 1,1 85,60 A25,25 0 1,1 35,35 Z" />
+    
+    <!-- Pulse/heartbeat line -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M40,60 L45,55 L50,65 L55,50 L60,70 L65,60 L70,60 L75,60" />
+    
+    <!-- Pulse dots as small circles -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M39,59 A2,2 0 1,1 41,61 A2,2 0 1,1 39,59 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M44,54 A2,2 0 1,1 46,56 A2,2 0 1,1 44,54 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M49,64 A2,2 0 1,1 51,66 A2,2 0 1,1 49,64 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,49 A2,2 0 1,1 56,51 A2,2 0 1,1 54,49 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M59,69 A2,2 0 1,1 61,71 A2,2 0 1,1 59,69 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M64,59 A2,2 0 1,1 66,61 A2,2 0 1,1 64,59 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M69,59 A2,2 0 1,1 71,61 A2,2 0 1,1 69,59 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M74,59 A2,2 0 1,1 76,61 A2,2 0 1,1 74,59 Z" />
+        
+</vector>
